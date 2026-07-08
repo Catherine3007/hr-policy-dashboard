@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>社保缴费与上海就业补贴政策</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div>
+        <h1>社保缴费与就业补贴看板</h1>
+        <p id="freshness">正在读取数据...</p>
+      </div>
+      <button id="refreshBtn" type="button">刷新数据</button>
+    </header>
+
+    <section id="notice" class="notice hidden"></section>
+
+    <section class="layout">
+      <div class="metrics-panel">
+        <div class="section-head">
+          <h2>城市指标对比</h2>
+          <span id="reviewCount"></span>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>城市</th>
+                <th>社保基数下限</th>
+                <th>社保基数上限</th>
+                <th>平均工资</th>
+                <th>月最低工资</th>
+                <th>小时最低工资</th>
+                <th>更新时间</th>
+              </tr>
+            </thead>
+            <tbody id="metricsBody">
+              <tr><td colspan="7">正在加载...</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <aside class="policy-panel">
+        <div class="section-head">
+          <h2>上海就业补贴政策</h2>
+          <span id="policyCount"></span>
+        </div>
+        <div class="policy-tabs" aria-label="就业补贴政策分类">
+          <span>扩岗补助</span>
+          <span>稳岗补贴</span>
+          <span>其他补助</span>
+        </div>
+        <div id="policyList" class="policy-list">正在加载...</div>
+      </aside>
+    </section>
+
+    <section class="log-panel">
+      <h2>最近采集状态</h2>
+      <div id="logs" class="logs"></div>
+    </section>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>

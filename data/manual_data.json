@@ -1,0 +1,496 @@
+{
+  "metrics": [
+    {
+      "city": "上海",
+      "metric_type": "social_base_min",
+      "value": "7460",
+      "unit": "元/月",
+      "effective_date": "2025-07-01",
+      "source_title": "上海市2025年度社保缴费基数下限",
+      "source_url": "https://rsj.sh.gov.cn/tgsgg_17341/20250918/t0035_1435637.html",
+      "status": "manual_verified"
+    },
+    {
+      "city": "上海",
+      "metric_type": "social_base_max",
+      "value": "37302",
+      "unit": "元/月",
+      "effective_date": "2025-07-01",
+      "source_title": "上海市2025年度社保缴费基数上限",
+      "source_url": "https://rsj.sh.gov.cn/tgsgg_17341/20250918/t0035_1435637.html",
+      "status": "manual_verified"
+    },
+    {
+      "city": "上海",
+      "metric_type": "avg_salary",
+      "value": "12434",
+      "unit": "元/月",
+      "effective_date": "2025-07-01",
+      "source_title": "上海市2024年度全口径城镇单位就业人员月平均工资",
+      "source_url": "https://rsj.sh.gov.cn/tgsgg_17341/20250918/t0035_1435637.html",
+      "status": "manual_verified"
+    },
+    {
+      "city": "上海",
+      "metric_type": "min_wage_monthly",
+      "value": "2740",
+      "unit": "元/月",
+      "effective_date": "2025-07-01",
+      "source_title": "上海市月最低工资标准",
+      "source_url": "https://rsj.sh.gov.cn/tgzfl_17732/20250714/t0035_1434097.html",
+      "status": "manual_verified"
+    },
+    {
+      "city": "上海",
+      "metric_type": "min_wage_hourly",
+      "value": "25",
+      "unit": "元/小时",
+      "effective_date": "2025-07-01",
+      "source_title": "上海市小时最低工资标准",
+      "source_url": "https://rsj.sh.gov.cn/tgzfl_17732/20250714/t0035_1434097.html",
+      "status": "manual_verified"
+    },
+    {
+      "city": "成都",
+      "metric_type": "social_base_min",
+      "value": "4588",
+      "unit": "元/月",
+      "effective_date": "2025-07-01",
+      "source_title": "四川省2025年度社会保险缴费基数下限",
+      "source_url": "https://rst.sc.gov.cn/rst/gsgg/2025/9/22/9a8e857a4e204a4da4d30d2d47279d43.shtml",
+      "status": "manual_verified"
+    },
+    {
+      "city": "成都",
+      "metric_type": "social_base_max",
+      "value": "22938",
+      "unit": "元/月",
+      "effective_date": "2025-07-01",
+      "source_title": "四川省2025年度社会保险缴费基数上限",
+      "source_url": "https://rst.sc.gov.cn/rst/gsgg/2025/9/22/9a8e857a4e204a4da4d30d2d47279d43.shtml",
+      "status": "manual_verified"
+    },
+    {
+      "city": "成都",
+      "metric_type": "avg_salary",
+      "value": "7646",
+      "unit": "元/月",
+      "effective_date": "2025-07-01",
+      "source_title": "四川省社保基数相关月平均工资参数",
+      "source_url": "https://rst.sc.gov.cn/rst/gsgg/2025/9/22/9a8e857a4e204a4da4d30d2d47279d43.shtml",
+      "status": "manual_verified"
+    },
+    {
+      "city": "成都",
+      "metric_type": "min_wage_monthly",
+      "value": "2330",
+      "unit": "元/月",
+      "effective_date": "2025-04-01",
+      "source_title": "四川省一类地区月最低工资标准，成都按适用区县执行",
+      "source_url": "https://www.sc.gov.cn/10462/zfwjts/2025/1/2/60841bcf38d844fb80ad1ea0b2d74e24.shtml",
+      "status": "manual_verified"
+    },
+    {
+      "city": "成都",
+      "metric_type": "min_wage_hourly",
+      "value": "23",
+      "unit": "元/小时",
+      "effective_date": "2025-04-01",
+      "source_title": "四川省一类地区小时最低工资标准，成都按适用区县执行",
+      "source_url": "https://www.sc.gov.cn/10462/zfwjts/2025/1/2/60841bcf38d844fb80ad1ea0b2d74e24.shtml",
+      "status": "manual_verified"
+    },
+    {
+      "city": "武汉",
+      "metric_type": "social_base_min",
+      "value": "4498",
+      "unit": "元/月",
+      "effective_date": "2025-07-01",
+      "source_title": "武汉市和省直2025年度社会保险缴费基数下限",
+      "source_url": "https://rst.hubei.gov.cn/zfxxgk/zc/qtzdgkwj/202509/t20250919_5775307.shtml",
+      "status": "manual_verified"
+    },
+    {
+      "city": "武汉",
+      "metric_type": "social_base_max",
+      "value": "22488",
+      "unit": "元/月",
+      "effective_date": "2025-07-01",
+      "source_title": "武汉市和省直2025年度社会保险缴费基数上限",
+      "source_url": "https://rst.hubei.gov.cn/zfxxgk/zc/qtzdgkwj/202509/t20250919_5775307.shtml",
+      "status": "manual_verified"
+    },
+    {
+      "city": "武汉",
+      "metric_type": "avg_salary",
+      "value": "7496",
+      "unit": "元/月",
+      "effective_date": "2025-07-01",
+      "source_title": "武汉市和省直社会保险缴费基数月标准",
+      "source_url": "https://rst.hubei.gov.cn/zfxxgk/zc/qtzdgkwj/202509/t20250919_5775307.shtml",
+      "status": "manual_verified"
+    },
+    {
+      "city": "武汉",
+      "metric_type": "min_wage_monthly",
+      "value": "2400",
+      "unit": "元/月",
+      "effective_date": "2025-12-01",
+      "source_title": "湖北省一档月最低工资标准，武汉适用区域按附件执行",
+      "source_url": "https://www.wuhan.gov.cn/zwgk/tzgg/202512/t20251227_2703389.shtml",
+      "status": "manual_verified"
+    },
+    {
+      "city": "武汉",
+      "metric_type": "min_wage_hourly",
+      "value": "24",
+      "unit": "元/小时",
+      "effective_date": "2025-12-01",
+      "source_title": "湖北省一档小时最低工资标准，武汉适用区域按附件执行",
+      "source_url": "https://www.wuhan.gov.cn/zwgk/tzgg/202512/t20251227_2703389.shtml",
+      "status": "manual_verified"
+    },
+    {
+      "city": "深圳",
+      "metric_type": "social_base_min",
+      "value": "4775",
+      "unit": "元/月",
+      "effective_date": "2025-07-01",
+      "source_title": "广东省2025年企业职工基本养老保险缴费基数下限（深圳部分口径另行公布时以深圳公告为准）",
+      "source_url": "https://hrss.gd.gov.cn/zwgk/xxgkml/bmwj/qtwj/shbz/content/post_4789618.html",
+      "status": "manual_verified"
+    },
+    {
+      "city": "深圳",
+      "metric_type": "social_base_max",
+      "value": "27549",
+      "unit": "元/月",
+      "effective_date": "2025-07-01",
+      "source_title": "广东省2025年企业职工基本养老保险缴费基数上限",
+      "source_url": "https://hrss.gd.gov.cn/zwgk/xxgkml/bmwj/qtwj/shbz/content/post_4789618.html",
+      "status": "manual_verified"
+    },
+    {
+      "city": "深圳",
+      "metric_type": "avg_salary",
+      "value": "9493",
+      "unit": "元/月",
+      "effective_date": "2025-01-01",
+      "source_title": "广东省2025年企业职工基本养老保险基本养老金计发基数（深圳计发基数另行公布）",
+      "source_url": "https://hrss.gd.gov.cn/zwgk/xxgkml/bmwj/qtwj/shbz/content/post_4789618.html",
+      "status": "manual_verified"
+    },
+    {
+      "city": "深圳",
+      "metric_type": "min_wage_monthly",
+      "value": "2520",
+      "unit": "元/月",
+      "effective_date": "2025-03-01",
+      "source_title": "深圳市月最低工资标准",
+      "source_url": "https://hrss.sz.gov.cn/gkmlpt/content/12/12014/post_12014783.html#1690",
+      "status": "manual_verified"
+    },
+    {
+      "city": "深圳",
+      "metric_type": "min_wage_hourly",
+      "value": "23.7",
+      "unit": "元/小时",
+      "effective_date": "2025-03-01",
+      "source_title": "深圳市小时最低工资标准",
+      "source_url": "https://hrss.sz.gov.cn/gkmlpt/content/12/12014/post_12014783.html#1690",
+      "status": "manual_verified"
+    },
+    {
+      "city": "南京",
+      "metric_type": "social_base_min",
+      "value": "4879",
+      "unit": "元/月",
+      "effective_date": "2025-01-01",
+      "source_title": "江苏省2025年度社会保险缴费工资基数下限",
+      "source_url": "http://jshrss.jiangsu.gov.cn/art/2025/9/18/art_78497_11643416.html",
+      "status": "manual_verified"
+    },
+    {
+      "city": "南京",
+      "metric_type": "social_base_max",
+      "value": "24396",
+      "unit": "元/月",
+      "effective_date": "2025-01-01",
+      "source_title": "江苏省2025年度社会保险缴费工资基数上限",
+      "source_url": "http://jshrss.jiangsu.gov.cn/art/2025/9/18/art_78497_11643416.html",
+      "status": "manual_verified"
+    },
+    {
+      "city": "南京",
+      "metric_type": "avg_salary",
+      "value": "8132",
+      "unit": "元/月",
+      "effective_date": "2025-01-01",
+      "source_title": "江苏省社保基数口径全口径月平均工资",
+      "source_url": "http://jshrss.jiangsu.gov.cn/art/2025/9/18/art_78497_11643416.html",
+      "status": "manual_verified"
+    },
+    {
+      "city": "南京",
+      "metric_type": "min_wage_monthly",
+      "value": "2490",
+      "unit": "元/月",
+      "effective_date": "2024-01-01",
+      "source_title": "江苏省一类地区月最低工资标准，南京适用",
+      "source_url": "https://jshrss.jiangsu.gov.cn/art/2024/1/15/art_77263_11124965.html",
+      "status": "manual_verified"
+    },
+    {
+      "city": "南京",
+      "metric_type": "min_wage_hourly",
+      "value": "24",
+      "unit": "元/小时",
+      "effective_date": "2024-01-01",
+      "source_title": "江苏省一类地区小时最低工资标准，南京适用",
+      "source_url": "https://jshrss.jiangsu.gov.cn/art/2024/1/15/art_77263_11124965.html",
+      "status": "manual_verified"
+    },
+    {
+      "city": "杭州",
+      "metric_type": "social_base_min",
+      "value": "4988",
+      "unit": "元/月",
+      "effective_date": "2025-01-01",
+      "source_title": "浙江省2025年度社会保险缴费基数下限",
+      "source_url": "https://rlsbt.zj.gov.cn/art/2025/9/18/art_1229506773_2569490.html",
+      "status": "manual_verified"
+    },
+    {
+      "city": "杭州",
+      "metric_type": "social_base_max",
+      "value": "24930",
+      "unit": "元/月",
+      "effective_date": "2025-01-01",
+      "source_title": "浙江省2025年度社会保险缴费基数上限",
+      "source_url": "https://rlsbt.zj.gov.cn/art/2025/9/18/art_1229506773_2569490.html",
+      "status": "manual_verified"
+    },
+    {
+      "city": "杭州",
+      "metric_type": "avg_salary",
+      "value": "8433",
+      "unit": "元/月",
+      "effective_date": "2025-09-17",
+      "source_title": "浙江省2024年非私营和私营单位就业人员加权平均工资月折算",
+      "source_url": "https://rlsbt.zj.gov.cn/art/2025/9/18/art_1229506773_2569490.html",
+      "status": "manual_verified"
+    },
+    {
+      "city": "杭州",
+      "metric_type": "min_wage_monthly",
+      "value": "2660",
+      "unit": "元/月",
+      "effective_date": "2026-01-01",
+      "source_title": "浙江省一档月最低工资标准，杭州适用区域按当地公布执行",
+      "source_url": "https://rlsbt.zj.gov.cn/col/col1389544/art/2025/art_419ff474d68e40e59238bc91e9be58cf.html",
+      "status": "manual_verified"
+    },
+    {
+      "city": "杭州",
+      "metric_type": "min_wage_hourly",
+      "value": "25",
+      "unit": "元/小时",
+      "effective_date": "2026-01-01",
+      "source_title": "浙江省一档小时最低工资标准，杭州适用区域按当地公布执行",
+      "source_url": "https://rlsbt.zj.gov.cn/col/col1389544/art/2025/art_419ff474d68e40e59238bc91e9be58cf.html",
+      "status": "manual_verified"
+    },
+    {
+      "city": "北京",
+      "metric_type": "social_base_min",
+      "value": "7162",
+      "unit": "元/月",
+      "effective_date": "2025-07-01",
+      "source_title": "北京市2025年度社会保险缴费基数下限",
+      "source_url": "https://rsj.beijing.gov.cn/xxgk/2024zcwj/202509/t20250918_4204880.html",
+      "status": "manual_verified"
+    },
+    {
+      "city": "北京",
+      "metric_type": "social_base_max",
+      "value": "35811",
+      "unit": "元/月",
+      "effective_date": "2025-07-01",
+      "source_title": "北京市2025年度社会保险缴费基数上限",
+      "source_url": "https://rsj.beijing.gov.cn/xxgk/2024zcwj/202509/t20250918_4204880.html",
+      "status": "manual_verified"
+    },
+    {
+      "city": "北京",
+      "metric_type": "avg_salary",
+      "value": "11937",
+      "unit": "元/月",
+      "effective_date": "2025-07-01",
+      "source_title": "北京市社保基数口径月平均工资（按上限300%折算）",
+      "source_url": "https://rsj.beijing.gov.cn/xxgk/2024zcwj/202509/t20250918_4204880.html",
+      "status": "manual_verified"
+    },
+    {
+      "city": "北京",
+      "metric_type": "min_wage_monthly",
+      "value": "2540",
+      "unit": "元/月",
+      "effective_date": "2025-09-01",
+      "source_title": "北京市月最低工资标准",
+      "source_url": "https://rsj.beijing.gov.cn/xwsl/mtgz/202507/t20250724_4157298.html",
+      "status": "manual_verified"
+    },
+    {
+      "city": "北京",
+      "metric_type": "min_wage_hourly",
+      "value": "27.7",
+      "unit": "元/小时",
+      "effective_date": "2025-09-01",
+      "source_title": "北京市小时最低工资标准",
+      "source_url": "https://rsj.beijing.gov.cn/xwsl/mtgz/202507/t20250724_4157298.html",
+      "status": "manual_verified"
+    }
+  ],
+  "policies": [
+    {
+      "title": "上海市职业技能提升补贴目录（2026年）发布",
+      "summary": "上海人社发布2026年职业技能提升补贴目录，自2026年3月1日起实施，用于支持劳动者技能提升、急需紧缺和高等级技能人才培养。",
+      "agency": "上海市人力资源和社会保障局",
+      "published_date": "2026-01-15",
+      "source_url": "https://rsj.sh.gov.cn/tjypx_17737/20260116/t0035_1438001.html",
+      "tags": [
+        "技能提升补贴",
+        "2026"
+      ]
+    },
+    {
+      "title": "上海市急需紧缺高技能人才职业（工种）目录（2026年）发布",
+      "summary": "目录聚焦三大先导产业、民生和城市运行保障重点行业及上海“五个中心”建设重点产业；目录内职业（工种）可按规定享受本市人才引进等政策支持。",
+      "agency": "上海市人力资源和社会保障局",
+      "published_date": "2026-07-02",
+      "source_url": "https://rsj.sh.gov.cn/tjypx_17737/20260702/t0035_1442059.html",
+      "tags": [
+        "高技能人才",
+        "就业培训",
+        "2026"
+      ]
+    },
+    {
+      "title": "重点群体一次性吸纳就业补贴和一次性扩岗补助政策问答",
+      "summary": "2025年1月1日至12月31日期间，符合条件的单位招用2025届及离校2年内未就业高校毕业生、16-24岁本市登记失业青年，可按每招用1人1500元享受一次性扩岗补助。",
+      "agency": "上海市人力资源和社会保障局",
+      "published_date": "2025-05-09",
+      "source_url": "https://rsj.sh.gov.cn/tzcjd_17352_17352/20250509/t0035_1432373.html",
+      "tags": [
+        "一次性扩岗补助",
+        "重点群体",
+        "1500元/人"
+      ]
+    },
+    {
+      "title": "合并实施重点群体一次性吸纳就业补贴和一次性扩岗补助政策的通知",
+      "summary": "沪人社规〔2025〕6号。2025年1月1日至12月31日期间，企业和社会组织招用2025届及离校2年内未就业高校毕业生、16-24岁本市登记失业青年，并足额缴纳3个月及以上失业、工伤、职工养老保险费，可按每招用1人1500元享受一次性扩岗补助；实行“免申即享”。",
+      "agency": "上海市人力资源和社会保障局等部门",
+      "published_date": "2025-05-09",
+      "source_url": "https://rsj.sh.gov.cn/tjypx_17728/20250509/t0035_1432370.html",
+      "tags": [
+        "正式通知",
+        "一次性吸纳就业补贴",
+        "一次性扩岗补助"
+      ]
+    },
+    {
+      "title": "一次性扩岗补助补贴范围问答",
+      "summary": "上海人社便民问答明确：2025年1月1日至12月31日期间，招用2025届及离校2年内未就业高校毕业生、16-24岁本市登记失业青年，签订劳动合同并足额缴纳3个月及以上失业、工伤、职工养老保险费的本市企业和社会组织，属于补贴范围。",
+      "agency": "上海市人力资源和社会保障局",
+      "published_date": "2025-05-27",
+      "source_url": "https://rsj.sh.gov.cn/tcjjyyhzc_17545/20250527/t0035_1432753.html",
+      "tags": [
+        "扩岗补助范围",
+        "便民问答"
+      ]
+    },
+    {
+      "title": "一次性扩岗补助补贴标准问答",
+      "summary": "上海人社便民问答明确：对符合条件的单位，可按每招用1人补贴1500元的标准享受一次性扩岗补助。",
+      "agency": "上海市人力资源和社会保障局",
+      "published_date": "2025-05-27",
+      "source_url": "https://rsj.sh.gov.cn/tcjjyyhzc_17545/20250527/t0035_1432754.html",
+      "tags": [
+        "扩岗补助标准",
+        "1500元/人"
+      ]
+    },
+    {
+      "title": "实施本市重点群体一次性吸纳就业补贴的通知",
+      "summary": "沪人社规〔2024〕7号。2024年1月1日至12月31日期间，吸纳本市2024届高校毕业生、离校2年内未就业高校毕业生、登记失业3个月及以上人员、登记失业16-24岁青年就业，并签订1年及以上劳动合同、按规定缴纳社会保险费的用人单位，可按2000元/人享受一次性吸纳就业补贴。",
+      "agency": "上海市人力资源和社会保障局等部门",
+      "published_date": "2024-04-25",
+      "source_url": "https://rsj.sh.gov.cn/tjypx_17728/20240506/t0035_1423925.html",
+      "tags": [
+        "正式通知",
+        "一次性吸纳就业补贴",
+        "2000元/人"
+      ]
+    },
+    {
+      "title": "重点群体一次性吸纳就业补贴问答",
+      "summary": "政策问答明确2024年一次性吸纳就业补贴范围、标准和申请方式：符合条件的用人单位按2000元/人享受补贴，采用“免申即享”方式，通过系统比对就业参保信息精准发放。",
+      "agency": "上海市人力资源和社会保障局",
+      "published_date": "2024-04-25",
+      "source_url": "https://rsj.sh.gov.cn/tzcjd_17352_17352/20240506/t0035_1423928.html",
+      "tags": [
+        "政策问答",
+        "一次性吸纳就业补贴",
+        "免申即享"
+      ]
+    },
+    {
+      "title": "用人单位吸纳重点群体给予一次性吸纳就业补贴办事指南",
+      "summary": "办事指南列明2023年一次性吸纳就业补贴的对象范围、办理模式、补贴标准、补贴期限和咨询电话；办理模式为用人单位免申即享，标准为2000元/人。",
+      "agency": "上海市人力资源和社会保障局",
+      "published_date": "2023-09-15",
+      "source_url": "https://rsj.sh.gov.cn/tzcqd_17752/20230915/t0035_1418359.html",
+      "tags": [
+        "办事指南",
+        "一次性吸纳就业补贴",
+        "免申即享"
+      ]
+    },
+    {
+      "title": "落实2024年度一次性扩岗补助政策有关工作的通知",
+      "summary": "鼓励企业吸纳2024届及离校2年内未就业普通高校毕业生、16-24岁本市登记失业青年；符合条件的企业可按每招用1人1500元享受一次性扩岗补助。",
+      "agency": "上海市人力资源和社会保障局",
+      "published_date": "2024-09-30",
+      "source_url": "https://rsj.sh.gov.cn/tjypx_17728/20241014/t0035_1428141.html",
+      "tags": [
+        "一次性扩岗补助",
+        "高校毕业生",
+        "免申即享"
+      ]
+    },
+    {
+      "title": "2024年上海市失业保险稳岗返还政策问答",
+      "summary": "符合条件的本市参保企业可享受失业保险稳岗返还，按“免申即享”方式办理；资金可用于职工生活补助、缴纳社会保险费、转岗培训、技能提升培训等稳定就业岗位支出。",
+      "agency": "上海市人力资源和社会保障局",
+      "published_date": "2024-05-17",
+      "source_url": "https://rsj.sh.gov.cn/tzcjd_17352_17352/20240528/t0035_1424349.html",
+      "tags": [
+        "稳岗返还",
+        "失业保险",
+        "免申即享"
+      ]
+    },
+    {
+      "title": "进一步做好本市毕业生相关就业补贴工作的通知",
+      "summary": "通知明确本市毕业生求职创业补贴等相关就业补贴安排，面向符合条件的毕业生和相关用人单位，服务高校毕业生等青年就业创业。",
+      "agency": "上海市人力资源社会保障局等部门",
+      "published_date": "2023-08-07",
+      "source_url": "https://www.shanghai.gov.cn/202317bmgfxwj/20230918/c863d7ff5ad446e2a0c45321d135e8cc.html",
+      "tags": [
+        "毕业生就业补贴",
+        "求职创业补贴"
+      ]
+    }
+  ]
+}
